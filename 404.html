@@ -32,9 +32,9 @@
   <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2BB3A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
   <b>IntelliGuard™</b>
   <div class="bar"></div>
-  <a id="direct" href="https://script.google.com/macros/s/AKfycbwnulIFmfE91KeqE-BK8QbnBJvkc-0Pxp8QG4s7Fr24u_-PhxqVn37_zx4nQIfCb2TlTQ/exec" rel="noopener">Taking a while? Open the console directly</a>
+  <a id="direct" href="#">Taking a while? Try again</a>
 </div>
-<noscript><p style="color:#F4F5F1;font-family:Arial,sans-serif;padding:24px">IntelliGuard needs JavaScript. <a style="color:#2BB3A3" href="https://script.google.com/macros/s/AKfycbwnulIFmfE91KeqE-BK8QbnBJvkc-0Pxp8QG4s7Fr24u_-PhxqVn37_zx4nQIfCb2TlTQ/exec">Open the console</a>.</p></noscript>
+<noscript><p style="color:#F4F5F1;font-family:Arial,sans-serif;padding:24px">IntelliGuard needs JavaScript. Turn it on and reload this page.</p></noscript>
 <script>
 (function () {
   var CONSOLE = 'https://script.google.com/macros/s/AKfycbwnulIFmfE91KeqE-BK8QbnBJvkc-0Pxp8QG4s7Fr24u_-PhxqVn37_zx4nQIfCb2TlTQ/exec', API = 'https://script.google.com/macros/s/AKfycbwwPb8CVhu7EyzARCS7FsNqzLlvBcexKoL7PDlHW2FoGc6BTe93zSoBZPVhdFucyWTskg/exec';
@@ -52,7 +52,7 @@
   var slow = setTimeout(function () { box.className = 'slow'; }, 12000);
   f.onload = function () { clearTimeout(slow); box.className = 'hidden'; setTimeout(function () { box.style.display = 'none'; }, 400); f.focus(); };
   document.body.appendChild(f);
-  document.getElementById('direct').href = src;
+  document.getElementById('direct').onclick = function (e) { e.preventDefault(); f.src = src; };
 })();
 </script>
 </body>
